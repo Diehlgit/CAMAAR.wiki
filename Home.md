@@ -36,19 +36,19 @@ Cada feature teria sua própria branch. O responsável por essa feature iria atu
 
 ## Pontuação para cálculo de velocity
 
-- Importar dados do SIGAA #98
-- Responder formulário #99;
-- Cadastrar usuários do sistema #100;
-- Gerar relatório do administrador #101;
--  Criar template de formulário #102 ;
--  Criar formulário de avaliação #103;
-- Sistema de Login #104;
-- Sistema de definição de senha #105;
-- Sistema de gerenciamento por departamento #106;
-- Redefinição de senha #107;
-- Atualizar base de dados com os dados do SIGAA #108
--  Visualização de formularios para responder #109.
-- Visualização de resultados dos formulários #110.
-- Visualização dos templates criados #111
-- Edição e deleção de templates #112.
-- Criação de formulários para docentes ou dicentes #113.
+- Importar dados do SIGAA #98: 3
+- Responder formulário #99: 2
+- Cadastrar usuários do sistema #100: 3
+- Gerar relatório do administrador #101: 2
+- Criar template de formulário #102: 3
+- Criar formulário de avaliação #103: 2
+- Sistema de Login #104: 2
+- Sistema de definição de senha #105: 3
+- Sistema de gerenciamento por departamento #106: 2 
+- Redefinição de senha #107: 3
+- Atualizar base de dados com os dados do SIGAA #108: 5 
+- Visualização de formularios para responder #109: 1
+- Visualização de resultados dos formulários #110: 1
+- Visualização dos templates criados #111: 1
+- Edição e deleção de templates #112: 1
+- Criação de formulários para docentes ou dicentes #113: 2
