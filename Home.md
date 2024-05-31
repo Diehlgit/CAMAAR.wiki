@@ -19,6 +19,11 @@ Guilherme Nonato da Silva - 221002020:
 - Cadastrar usuários do sistema #100;
 - Edição e deleção de templates #112.
 
+Hiago Sousa Rocha - 221002049
+- Visualização dos templates criados #111
+- Atualizar base de dados com os dados do SIGAA #108
+- Importar dados do SIGAA #98
+
 Lucas Teixeira de Souza - 221017041 - Product Owner: 
 -  Criar template de formulário #102 ;
 -  Criar formulário de avaliação #103;
