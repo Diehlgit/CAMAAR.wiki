@@ -38,6 +38,18 @@ Lucas Teixeira de Souza - 221017041 - Product Owner:
 Foi definida a seguinte política de branching para o desenvolvimento dessa sprint:
 Cada feature teria sua própria branch. O responsável por essa feature iria atuar nessa branch e após terminar iria pedir pros outros integrantes revisarem o código e então ela poderia ser aceita para a branch final da sprint.
 
+## Regras de Negócios
+
+Foram definidas as seguintes regras de negócio para o bom funcionamento da aplicação:
+
+- O cadastro de um aluno deve ser importado do SIGAA e o aluno deve mudar sua senha após seu primeiro login
+- Alunos não podem se cadastrar
+- Apenas administradores podem criar e editar templates e formulários
+- Cada formulário deve possuir uma turma de destino, de forma que somente os alunos das turmas selecionadas tenham acesso ao formulário
+- Alunos podem ver apenas sua própria nota
+- Apenas administradores podem ver a nota de todos os alunos
+- A atualização do banco de dados com mudanças locais pendentes deve ser automática
+
 ## Pontuação para cálculo de velocity
 
 - Importar dados do SIGAA #98: 3
