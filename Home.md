@@ -1,6 +1,10 @@
 
 # CAMAAR
 
+Este projeto tem como objetivo desenvolver um site para os professores e alunos do CIC possam criar e responder formulários acadêmicos.
+
+Para o desenvolvimento desse projeto será seguida a abordagem Ágil de desenvolvimento.
+
 ## Integrantes
 
 Arthur Diehl Barroso - 221029991 - Scrum Master:
