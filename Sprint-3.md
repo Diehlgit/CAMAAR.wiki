@@ -26,6 +26,12 @@ De acordo com o RDoc, essa é a taxa de documentação do código:
 |Nome|ABC Score antes|Complexity/Method antes|ABC Score depois|Complexity/Method depois|
 |---|:---:|:---:|:---:|:---:|
 |ResultadosController|A|6.7|C|14.4|
+|TurmasController|C|10.0|C|10.4|
+|DisciplinasController|B|5.5|B|5.6|
+|FormulariosController|A|5.2|A|3.8|
+|PagesController|A|17.0|A|14.6|
+|SessionsController|A|7.9|A|10.2|
+|TemplatesController|A|4.2|A|4.5|
 
 ### Código Antes
 ```
