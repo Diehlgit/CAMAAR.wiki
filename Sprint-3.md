@@ -1,5 +1,7 @@
 # Relatório
+
 ##ABC Score
+
 Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), foi obtida a seguinte análise:
 
 ![ABCScore](https://github.com/Diehlgit/CAMAAR/assets/134322569/641f2682-5211-4d11-8171-b6f557e75738)
