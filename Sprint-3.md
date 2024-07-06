@@ -8,8 +8,7 @@ Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), 
 
 ![ScoreSummary](https://github.com/Diehlgit/CAMAAR/assets/134322569/8cfe0c2a-a79a-4f0e-88a7-edf227f96f29)
 
-A classe de maior complexidade foi DeviseController. Essa classe foi obtido de [Devise](https://github.com/heartcombo/devise/blob/main/app/controllers/devise_controller.rb). Já a segunda classe de maior complexidade foi o TurmasController, com Rating C seus principais métodos são métodos de criar e lidar com turmas no banco de dados, como são métodos muito similares aos de outros controllers imagina-se que sua complexidade vem do parser de Json's para importar dados.
-
+A classe de maior complexidade foi DeviseController. Essa classe foi obtido de [Devise](https://github.com/heartcombo/devise/blob/main/app/controllers/devise_controller.rb). Já a segunda e teceira classes de maiores complexidades foram o TurmasController e ResultadosController. Pelo relatório, as reclamações foram principalmente sobre a quantidade de métodos dessas classes, repetições de código e "Feature envy".
 
 
 ## Refatorações
