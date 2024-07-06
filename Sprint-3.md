@@ -14,8 +14,6 @@ Em relação à sprint-2 temos o seguinte ABC Score:
 
 ![Sprint2ABCScore](https://github.com/Diehlgit/CAMAAR/assets/109252470/8b35187f-c27d-46f6-b61a-e3728821b62a)
 
-Pode ser notado que o refatoramento de "Schema" foi siginificativo.
-
 ## RDoc
 
 De acordo com o RDoc, essa é a taxa de documentação do código:
