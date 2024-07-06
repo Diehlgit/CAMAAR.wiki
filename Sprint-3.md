@@ -10,6 +10,11 @@ Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), 
 
 A classe de maior complexidade foi DeviseController. Essa classe foi obtido de [Devise](https://github.com/heartcombo/devise/blob/main/app/controllers/devise_controller.rb). Já a segunda e teceira classes de maiores complexidades foram o TurmasController e ResultadosController. Pelo relatório, as reclamações foram principalmente sobre a quantidade de métodos dessas classes, repetições de código e "FeatureEnvy".
 
+Em relação à sprint-2 temos o seguinte ABC Score:
+
+![Sprint2ABCScore](https://github.com/Diehlgit/CAMAAR/assets/134322569/64751336-3b37-419d-9493-066953233ea0)
+
+Pode ser notado que o refatoramento de "Schema" foi siginificativo.
 
 ## Refatorações
 Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), as seguintes refatorações de código foram possíveis:
