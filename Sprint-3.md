@@ -23,7 +23,10 @@ De acordo com o RDoc, essa é a taxa de documentação do código:
 ![RDoc](https://github.com/Diehlgit/CAMAAR/assets/134322569/e8d9a0b6-07fb-472b-adab-26d8845325c0)
 
 ## Refatorações
-Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), as seguintes refatorações de código foram possíveis:
 |Nome|ABC Score antes|ABC Score depois|
 |---|---|---|
-|...|...|...|
+|Docente|C|A|
+|Dicente|B|A|
+|Disciplina|B|A|
+|Turma|B|A|
+|ResultadosController|A|C|
