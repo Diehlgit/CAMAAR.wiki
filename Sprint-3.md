@@ -1,3 +1,9 @@
+# Integrantes
+* Arthur Diehl Barroso - 221029991
+* Guilherme da Rocha Cunha- 221030007
+* Guilherme Nonato da Silva - 221002020
+* Lucas Teixeira de Souza - 221017041
+
 # Relatório
 
 ## ABC Score
