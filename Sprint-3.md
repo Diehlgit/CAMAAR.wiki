@@ -26,8 +26,9 @@ De acordo com o RDoc, essa é a taxa de documentação do código:
 |Nome|ABC Score antes|Complexity/Method antes|ABC Score depois|Complexity/Method depois|
 |---|:---:|:---:|:---:|:---:|
 |ResultadosController|A|6.7|C|14.4|
+
+### Código Antes
 ```
-# Código antes
 class ResultadosController < ApplicationController
   def new
     @formulario = Formulario.find(params[:formulario_id])
@@ -56,6 +57,8 @@ class ResultadosController < ApplicationController
 end
 
 ```
+
+### Código depois
 ```
 # Código depois
 class ResultadosController < ApplicationController
