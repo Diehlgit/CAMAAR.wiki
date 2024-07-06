@@ -60,7 +60,6 @@ end
 
 ### Código depois
 ```
-# Código depois
 class ResultadosController < ApplicationController
   before_action :set_resultado, only: [:show, :edit, :update]
 
