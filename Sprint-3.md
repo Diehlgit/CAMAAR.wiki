@@ -12,7 +12,7 @@ A classe de maior complexidade foi DeviseController. Essa classe foi obtido de [
 
 Em relação à sprint-2 temos o seguinte ABC Score:
 
-![Sprint2ABCScore](https://github.com/Diehlgit/CAMAAR/assets/134322569/64751336-3b37-419d-9493-066953233ea0)
+![Sprint2ABCScore](https://github.com/Diehlgit/CAMAAR/assets/109252470/8b35187f-c27d-46f6-b61a-e3728821b62a)
 
 Pode ser notado que o refatoramento de "Schema" foi siginificativo.
 
