@@ -1,6 +1,6 @@
 # Relatório
 
-##ABC Score
+## ABC Score
 
 Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), foi obtida a seguinte análise:
 
@@ -8,7 +8,7 @@ Utilizando a ferramenta [RubyCritic](https://github.com/whitesmith/rubycritic), 
 
 ![ScoreTable](https://github.com/Diehlgit/CAMAAR/assets/134322569/9cdd7d00-a4ae-4122-aeaf-f55a74f28b96)
 
-
+Como pode ser observado, a classe de maior complexidade foi DeviseController. Essa classe foi obtido de 
 
 
 ## Refatorações
